@@ -984,7 +984,7 @@ def create_interface():
     .sec-head h2 { font-size: 30px !important; color: var(--ink) !important; margin: 8px 0 6px !important; }
     .sec-head p { color: #64748b; font-size: 15px; margin: 0; }
     .site-footer { margin-top: 34px; background: #0f172a; color: #cbd5e1; border-radius: 16px; padding: 34px 40px 22px; }
-    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 28px; }
+    .footer-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 28px; }
     .footer-brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 19px; color: #fff; margin-bottom: 12px; }
     .footer-col h5 { color: #fff; font-size: 12px; letter-spacing: 1.2px; text-transform: uppercase; margin: 0 0 14px; }
     .footer-col a { display: block; color: #94a3b8; font-size: 14px; text-decoration: none; margin-bottom: 9px; }
@@ -1077,7 +1077,6 @@ def create_interface():
                 <a href="#">Departments</a>
                 <a href="#">Specialists</a>
                 <a href="#">Assessment</a>
-                <a href="#">Contact</a>
             </div>
             <div class="nav-cta">Book Appointment</div>
         </nav>
@@ -1398,15 +1397,8 @@ def create_interface():
                     <a href="#">Insurance</a>
                     <a href="#">Health Records</a>
                 </div>
-                <div class="footer-col">
-                    <h5>Contact</h5>
-                    <a href="#">+1 (800) 555-0142</a>
-                    <a href="#">care@cardiocare.example</a>
-                    <a href="#">1200 Medical Plaza, Suite 400</a>
-                    <a href="#">Emergency: 911</a>
-                </div>
             </div>
-            <div class="footer-note">&copy; 2026 CardioCare Institute &bull; For educational use only — not a substitute for professional medical advice.</div>
+            <div class="footer-note">&copy; 2026 Naim Shah &bull; For educational use only — not a substitute for professional medical advice.</div>
         </section>
         """)
 

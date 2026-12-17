@@ -405,7 +405,7 @@ For questions, issues, or contributions:
 =======
 # ❤️ Heart Disease Prediction System
 
-## 🌟 Developed by Samyak Kamble
+## 🌟 Developed by Naim Shah
 
 ![Heart Disease Prediction](https://img.shields.io/badge/Health-AI-red?style=for-the-badge&logo=heart)
 
@@ -560,18 +560,11 @@ The model is trained on a comprehensive dataset of heart disease cases with the 
 
 ## 👨‍💻 Developer Information
 
-This project was developed by **Samyak Kamble** as a comprehensive heart disease risk assessment tool combining medical knowledge with advanced machine learning techniques.
+This project was developed by **Naim Shah** as a comprehensive heart disease risk assessment tool combining medical knowledge with advanced machine learning techniques.
 
 ## 📄 License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 📞 Contact
-
-For questions, suggestions, or collaborations, please contact:
-- **Samyak Kamble**
-- Email: samyakkamble6659@gmail.com
-- LinkedIn: [linkedin.com/in/samyak-kamble](https://linkedin.com/in/samyak-kamble6659)
 
 ---
 
