@@ -12,6 +12,16 @@ from src.utils.data_loader import load_sample_data, split_data, generate_example
 from src.models.model import HeartDiseaseModel
 from src.ui.console_interface import ConsoleInterface
 
+# Serverless hosts (e.g. Vercel) keep the filesystem read-only apart from /tmp
+if os.environ.get('VERCEL'):
+    os.environ.setdefault('MPLCONFIGDIR', '/tmp/matplotlib')
+    os.makedirs('/tmp/matplotlib', exist_ok=True)
+
+import gradio as gr
+from fastapi import FastAPI
+
+import heart_disease_app as heart_app
+
 
 def train_model(save_path='models/heart_disease_model.joblib'):
     """
@@ -141,6 +151,18 @@ def main():
     use_console = input("\nWould you like to use the interactive console interface? (y/n): ").lower() == 'y'
     if use_console:
         run_console_interface(model_path)
+
+
+# ---------------------------------------------------------------------------
+# ASGI entrypoint for serverless platforms (Vercel looks for a top-level `app`)
+# ---------------------------------------------------------------------------
+if os.environ.get('VERCEL'):
+    heart_app.MODEL_PATH = '/tmp/heart_disease_model.joblib'
+
+heart_app.model = heart_app.ensure_model_exists()
+
+app = FastAPI()
+app = gr.mount_gradio_app(app, heart_app.create_interface(), path='/')
 
 
 if __name__ == "__main__":

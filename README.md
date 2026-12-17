@@ -559,7 +559,21 @@ The model is trained on a comprehensive dataset of heart disease cases with the 
 5. Performance evaluation on test data
 
 ## 👨‍💻 Developer Information
+import os, sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+
+from fastapi import FastAPI
+import gradio as gr
+
+import heart_disease_app as hd
+
+# Serverless filesystems are read-only apart from /tmp
+hd.MODEL_PATH = os.path.join("/tmp", "heart_disease_model.joblib")
+hd.model = hd.ensure_model_exists()
+
+app = FastAPI()
+app = gr.mount_gradio_app(app, hd.create_interface(), path="/")
 This project was developed by **Naim Shah** as a comprehensive heart disease risk assessment tool combining medical knowledge with advanced machine learning techniques.
 
 ## 📄 License
